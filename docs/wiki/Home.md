@@ -1,7 +1,5 @@
 # UAMS 2020 - LearnDash
 
-Written against v1.0.2.
-
 This wiki documents what the UAMS 2020 - LearnDash plugin changes on a WordPress site that runs LearnDash with the UAMS 2020 theme. The [README](https://github.com/UAMS-Web/uamswp-learndash-pages/blob/main/README.md) keeps the overview, how to run the tests, and the credits.
 
 **Getting started**
