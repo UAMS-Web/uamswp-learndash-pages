@@ -1,7 +1,5 @@
 # What the plugin changes
 
-Written against v1.0.2.
-
 The plugin makes three changes, each through a standard WordPress hook in `uamswp-learndash-pages.php`. It has no settings screen and stores nothing in the database: activating it applies all three, and deactivating it removes them.
 
 | Change | Hook | Applies to | Effect |

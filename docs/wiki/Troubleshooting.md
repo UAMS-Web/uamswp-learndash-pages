@@ -1,7 +1,5 @@
 # Troubleshooting
 
-Written against v1.0.2.
-
 - [A course or lesson page is not styled like other pages](#a-course-or-lesson-page-is-not-styled-like-other-pages)
 - [A video on a quiz page is not responsive](#a-video-on-a-quiz-page-is-not-responsive)
 - [A user cannot see the admin bar](#a-user-cannot-see-the-admin-bar)
