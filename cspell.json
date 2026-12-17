@@ -1,7 +1,34 @@
 {
   "version": "0.2",
   "language": "en-US",
-  "description": "Every word below is a name that cannot be reworded: UAMS is the organization, uamswp and learndash are parts of this plugin's slug and file names, and sfwd is the prefix of LearnDash's post types (sfwd-courses, sfwd-lessons, sfwd-quiz).",
-  "words": ["learndash", "sfwd", "UAMS", "uamswp"],
-  "ignorePaths": ["vendor/**", "composer.lock", ".claude/**", ".agents/**", ".cursor/**"]
+  "description": "Every word below is a name that cannot be reworded: UAMS is the organization, uamswp and learndash are parts of this plugin's slug and file names, and sfwd is the prefix of LearnDash's post types (sfwd-courses, sfwd-lessons, sfwd-quiz). shivammathur is the owner in the shivammathur/setup-php action reference and the input description that names it. The shared words, and any this repository adds, are in project-words.txt.",
+  "words": [
+    "learndash",
+    "sfwd",
+    "shivammathur",
+    "UAMS",
+    "uamswp"
+  ],
+  "dictionaryDefinitions": [
+    {
+      "name": "project-words",
+      "path": "./project-words.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": [
+    "project-words"
+  ],
+  "ignorePaths": [
+    ".git/**",
+    ".claude/**",
+    ".agents/**",
+    ".cursor/**",
+    "node_modules/**",
+    "vendor/**",
+    "composer.lock",
+    "package-lock.json",
+    "project-words.txt"
+  ],
+  "useGitignore": true
 }

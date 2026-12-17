@@ -4,3 +4,4 @@
 /tests/Integration/vendor/
 /.phpstan/
 /.rector/
+/node_modules/
