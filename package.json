@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "description": "Development tooling only: the spell check. Nothing here ships in the plugin download.",
+  "scripts": {
+    "spell": "node scripts/spell.mjs"
+  },
+  "devDependencies": {
+    "cspell": "^10.7.0"
+  }
+}

@@ -6,7 +6,7 @@ name: CI
 #
 # - The `uses:` reference names a release tag, never a branch, so a change to the shared chain
 #   reaches this repository only when the tag here moves.
-# - Gated on RUN_REMOTE_CI like the rest of CI: both jobs carry
+# - Gated on RUN_REMOTE_CI like the rest of CI: every job carries
 #   `if: vars.RUN_REMOTE_CI != 'false'`, so a private repository, where the variable is `false`,
 #   skips them before a runner is dispatched and bills no minutes. A skipped run is not a passing
 #   run: nothing has read the pull request while the switch is off.
@@ -57,9 +57,26 @@ jobs:
       changed-tests: true
       changed-tests-paths: tests/Unit
 
+  # The spell check (the spell-check skill). It needs no PHP, so it runs beside `checks` rather than in
+  # the shared chain, and `CI` needs it like any other job here.
+  # PARITY: the `spell` job in local-ci.json runs the same `npm run spell`.
+  spell:
+    name: Spell check
+    if: vars.RUN_REMOTE_CI != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run spell
+
   ci:
     name: CI
-    needs: [checks]
+    needs: [checks, spell]
     if: always() && vars.RUN_REMOTE_CI != 'false'
     runs-on: ubuntu-latest
     timeout-minutes: 5
