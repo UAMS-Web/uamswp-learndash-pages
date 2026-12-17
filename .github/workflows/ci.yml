@@ -46,7 +46,9 @@ jobs:
       mutate-ignore-paths: tests
       floor-lint: true
       floor-lint-php: '8.2'
-      floor-lint-command: git ls-files -z -- '*.php' ':!tests' | xargs -0 -n1 php -l
+      # PARITY: the `lint-floor` job in local-ci.json lints the same set: the PHP the download ships,
+      # not tests or the synced tooling. Change the exclusions here and its `each` globs there together.
+      floor-lint-command: git ls-files -z -- '*.php' ':!tests' ':!.claude' ':!.agents' ':!rector*.php' | xargs -0 -n1 php -l
       download-archive: true
       download-archive-command: node .claude/skills/download-archive-check/check-download-archive.mjs
       pest-command: composer test:unit

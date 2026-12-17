@@ -19,7 +19,10 @@
       "each": [
         "**/*.php",
         "!vendor/**",
-        "!tests/**"
+        "!tests/**",
+        "!.claude/**",
+        "!.agents/**",
+        "!rector*.php"
       ],
       "always": true
     },
