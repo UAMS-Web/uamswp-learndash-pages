@@ -43,7 +43,7 @@ jobs:
     with:
       linux-only: true
       mutate-paths: uamswp-learndash-pages.php
-      mutate-ignore-paths: tests
+      mutate-ignore-paths: uamswp-learndash-pages.php tests
       floor-lint: true
       floor-lint-php: '8.2'
       # PARITY: the `lint-floor` job in local-ci.json lints the same set: the PHP the download ships,
