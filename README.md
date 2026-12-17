@@ -27,5 +27,3 @@ Developers:
 
 - Josh Daugherty
 - Todd McKee
-
-This line is planted to test the spell check: recieve.
